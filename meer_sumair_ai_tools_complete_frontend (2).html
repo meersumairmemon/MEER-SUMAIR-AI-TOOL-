@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MEER SUMAIR AI TOOLS</title>
+<style>
+:root{--bg:#080808;--card:#141414;--card2:#1c1a16;--gold:#d9ad55;--gold2:#f3d58d;--line:#49381c;--muted:#aaa69d;--white:#f7f4ec}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--white);font-family:Arial, sans-serif}button,input,textarea,select{font:inherit}button{cursor:pointer}
+header{position:sticky;top:0;z-index:20;background:#090909f5;border-bottom:1px solid var(--line);backdrop-filter:blur(12px)}
+.nav{max-width:1200px;margin:auto;padding:14px 20px;display:flex;align-items:center;justify-content:space-between;gap:16px}.brand{font-weight:900;color:var(--gold);font-size:19px;letter-spacing:1px}.brand span{display:block;color:#eee;font-size:10px;letter-spacing:5px;margin-top:4px}
+nav{display:flex;gap:5px;flex-wrap:wrap}nav button,.linkbtn{background:none;border:1px solid transparent;color:#ddd;padding:10px;border-radius:9px}nav button:hover,.linkbtn:hover{border-color:var(--gold);color:var(--gold)}
+.gold{border:0;border-radius:10px;padding:12px 18px;background:linear-gradient(135deg,var(--gold2),#b9822c);color:#17120a;font-weight:800}.gold:hover{filter:brightness(1.08)}.outline{border:1px solid var(--gold);border-radius:10px;padding:11px 16px;background:transparent;color:var(--gold)}
+main{max-width:1200px;margin:auto;padding:28px 20px 70px}.page{display:none}.page.active{display:block}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:32px;align-items:center;padding:45px 0 55px}.eyebrow{font-size:12px;color:var(--gold);letter-spacing:3px;font-weight:bold}.hero h1{font-size:clamp(40px,6vw,70px);line-height:1.04;margin:16px 0}.hero h1 span,.goldtext{color:var(--gold)}.hero p{max-width:650px;color:#bbb6ab;line-height:1.8;font-size:17px}.heroart{min-height:320px;border:1px solid var(--line);border-radius:25px;background:radial-gradient(circle at center,#453315,#18130b 60%,#0d0d0d);display:grid;place-items:center;text-align:center;box-shadow:0 20px 70px #000}.orb{height:170px;width:170px;border:1px solid var(--gold);border-radius:50%;display:grid;place-items:center;font-size:65px;color:var(--gold);box-shadow:0 0 70px #d9ad5530}
+.head{display:flex;justify-content:space-between;align-items:end;gap:12px;margin:34px 0 18px}.head h2{margin:0;font-size:28px}.sub{color:var(--muted);font-size:14px;line-height:1.7;margin:7px 0 0}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:15px}.tool,.card{background:linear-gradient(145deg,#1b1b1b,#101010);border:1px solid #382d1c;border-radius:17px;padding:19px}.tool{min-height:175px;transition:.2s}.tool:hover{transform:translateY(-3px);border-color:var(--gold)}.ico{font-size:29px}.tool h3{margin:12px 0 7px;font-size:17px}.tool p{color:var(--muted);font-size:13px;line-height:1.6;min-height:38px}.tool button{background:none;border:0;color:var(--gold);font-weight:bold;padding:5px 0}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:24px;margin-top:22px}.plans{display:grid;grid-template-columns:1fr 1fr;gap:18px}.plan{background:linear-gradient(145deg,#211a0e,#121212);border:1px solid #61471f;border-radius:18px;padding:25px}.price{font-size:42px;font-weight:900;color:var(--gold);margin:12px 0}.price small{font-size:14px;color:#aaa}.list{color:#ddd;line-height:2.1;padding-left:20px}.muted{color:var(--muted);line-height:1.7}.field{display:block;width:100%;background:#090909;border:1px solid #4a391e;border-radius:9px;color:white;padding:13px;margin:8px 0 16px}.label{font-size:13px;color:#ddd}.form{max-width:560px;margin:24px auto}.notice{padding:14px;border-left:3px solid var(--gold);background:#211b10;color:#d8c59e;border-radius:7px;font-size:13px;line-height:1.7;margin-top:15px}.statgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:13px}.stat{padding:18px;border:1px solid var(--line);border-radius:13px;background:#111}.stat b{display:block;color:var(--gold);font-size:25px;margin-top:7px}
+footer{border-top:1px solid var(--line);padding:28px 18px;text-align:center;color:#888176;font-size:13px}
+@media(max-width:850px){.hero{grid-template-columns:1fr;padding:25px 0 40px}.heroart{min-height:230px}.grid{grid-template-columns:repeat(2,1fr)}.plans{grid-template-columns:1fr}.nav{flex-wrap:wrap}.nav nav{order:3;width:100%}.statgrid{grid-template-columns:1fr 1fr}}
+@media(max-width:480px){main{padding:17px 13px 55px}.hero h1{font-size:43px}.hero p{font-size:15px}.grid{gap:9px}.tool{padding:13px;min-height:180px}.tool h3{font-size:15px}.tool p{font-size:12px}.head h2{font-size:23px}.nav{padding:12px}.brand{font-size:17px}nav button{font-size:12px;padding:8px 7px}}
+</style></head>
+<body>
+<header><div class="nav">
+ <div class="brand">MEER SUMAIR<span>AI TOOLS</span></div>
+ <nav>
+  <button onclick="go('home')">Home</button><button onclick="go('tools')">AI Tools</button><button onclick="go('premium')">Premium</button><button onclick="go('login')">Login</button>
+ </nav><button class="gold" onclick="go('signup')">Join Premium</button>
+</div></header>
+<main>
+<section id="home" class="page active">
+ <div class="hero"><div><div class="eyebrow">CREATE • IMAGINE • INNOVATE</div><h1>Your Ideas,<br><span>Powered by AI.</span></h1><p>Welcome to MEER SUMAIR AI TOOLS — ایک جگہ جہاں آپ تخلیقی AI ٹولز دریافت کر سکتے ہیں۔ تصاویر، ویڈیوز، آواز، تحریر اور ڈیزائن کے نئے امکانات۔</p><button class="gold" onclick="go('tools')">Explore AI Tools</button> <button class="outline" onclick="go('premium')">View Premium</button></div>
+ <div class="heroart"><div><div class="orb">✦</div><h2 class="goldtext" style="letter-spacing:4px">AI TOOLS</h2><p class="muted">Create something amazing</p></div></div></div>
+ <div class="head"><div><h2>Popular AI Tools</h2><p class="sub">اپنے کام کے لیے ٹول منتخب کریں</p></div><button class="linkbtn" onclick="go('tools')">View all →</button></div>
+ <div class="grid" id="popular"></div>
+ <div class="panel"><div class="eyebrow">ONE MONTHLY PLAN</div><h2>Unlock Premium Creativity</h2><div class="price">Rs. 999 <small>/ month</small></div><p class="muted">Premium membership کے ذریعے دستیاب ٹولز تک رسائی حاصل کریں۔ اصل AI سروسز اور ادائیگی کی سہولت اگلے مرحلے میں منسلک ہوگی۔</p><button class="gold" onclick="go('premium')">See Premium Plan</button></div>
+</section>
+<section id="tools" class="page"><div class="head"><div><h2>All AI Tools</h2><p class="sub">اپنا مطلوبہ ٹول تلاش کریں</p></div></div><input class="field" id="search" placeholder="Search tools..." oninput="searchTools()"><div class="grid" id="alltools"></div></section>
+<section id="premium" class="page"><div class="head"><div><h2>Premium Membership</h2><p class="sub">سادہ ماہانہ سبسکرپشن</p></div></div><div class="plans"><div class="plan"><div class="eyebrow">PREMIUM • MONTHLY</div><h2>All Access Membership</h2><div class="price">Rs. 999 <small>/ month</small></div><ul class="list"><li>AI Image Generator</li><li>AI Video Generator</li><li>AI Voice Generator</li><li>Text to Speech</li><li>Urdu AI Writer</li><li>Thumbnail Maker</li><li>Logo Maker</li><li>Background Remover</li></ul><button class="gold" onclick="go('signup')">Create Account</button></div><div class="plan"><h2>Membership Details</h2><p class="muted">یہ ابتدائی ویب سائٹ ڈیزائن ہے۔ Premium کی حقیقی خریداری، ادائیگی کی تصدیق، خودکار رکنیت اور AI جنریشن کو محفوظ Backend اور منظور شدہ سروسز سے جوڑا جائے گا۔</p><div class="notice">یہاں فی الحال کوئی حقیقی ادائیگی نہ کریں۔ قیمت Rs. 999 ماہانہ بطور مجوزہ پلان دکھائی گئی ہے۔</div></div></div></section>
+<section id="login" class="page"><div class="panel form"><h2>Login to Your Account</h2><p class="muted">اپنے Email اور Password سے لاگ اِن کریں۔</p><form onsubmit="demo(event,'Login')"><label class="label">Email</label><input class="field" type="email" required placeholder="name@example.com"><label class="label">Password</label><input class="field" type="password" required placeholder="Password"><button class="gold">Login</button></form><p class="muted">اکاؤنٹ نہیں؟ <a href="#" onclick="go('signup')" class="goldtext">Sign Up</a></p><div class="notice">Login ابھی صرف ڈیزائن ہے؛ اصل اکاؤنٹ سسٹم Backend منسلک ہونے کے بعد کام کرے گا۔</div></div></section>
+<section id="signup" class="page"><div class="panel form"><h2>Create Account</h2><p class="muted">MEER SUMAIR AI TOOLS میں خوش آمدید۔</p><form onsubmit="demo(event,'Sign Up')"><label class="label">Full Name</label><input class="field" required placeholder="Your name"><label class="label">Email</label><input class="field" type="email" required placeholder="name@example.com"><label class="label">Password</label><input class="field" type="password" minlength="8" required placeholder="At least 8 characters"><button class="gold">Create Account</button></form><div class="notice">یہ فارم ابھی حقیقی اکاؤنٹ نہیں بناتا۔ اکاؤنٹس محفوظ طریقے سے Backend پر بنائے جائیں گے۔</div></div></section>
+<section id="dashboard" class="page"><div class="head"><div><h2>User Dashboard</h2><p class="sub">آپ کی ممبرشپ اور ٹولز کا خلاصہ</p></div></div><div class="statgrid"><div class="stat">Membership<b>Not Active</b></div><div class="stat">Plan<b>Monthly</b></div><div class="stat">Tools<b>8</b></div></div><div class="panel"><h3>My Account</h3><p class="muted">Login اور Premium کی حقیقی معلومات Backend سے منسلک ہونے کے بعد یہاں دکھائی جائیں گی۔</p></div></section>
+<section id="admin" class="page"><div class="head"><div><h2>Admin Dashboard Preview</h2><p class="sub">صرف منتظم کے لیے انتظامی ڈیش بورڈ کا ڈیزائن</p></div></div><div class="statgrid"><div class="stat">Members<b>—</b></div><div class="stat">Payments<b>—</b></div><div class="stat">Active Plans<b>—</b></div></div><div class="notice">Admin authentication اور حقیقی ریکارڈز ابھی شامل نہیں۔ اسے محفوظ سرور سائیڈ اختیارات کے ساتھ بنایا جائے گا۔</div></section>
+<section id="workspace" class="page"><div class="panel" style="max-width:760px;margin:20px auto"><button class="linkbtn" onclick="go('tools')">← Back to tools</button><h2 id="tooltitle">AI Tool</h2><p class="muted" id="tooldesc"></p><label class="label">اپنی ہدایات لکھیں</label><textarea class="field" rows="5" placeholder="Describe what you want to create..."></textarea><button class="gold" onclick="alert('AI service ابھی منسلک نہیں۔ اصل جنریشن کے لیے API اور Backend درکار ہیں۔')">Generate Preview</button><div class="notice">یہ فی الحال UI پریویو ہے۔ اصل AI نتیجہ فراہم کرنے کے لیے متعلقہ AI API منسلک کرنا ضروری ہے۔</div></div></section>
+</main><footer>© 2026 MEER SUMAIR AI TOOLS • BLACK & GOLD • ALL RIGHTS RESERVED</footer>
+<script>
+const data=[
+['🎨','AI Image Generator','Text prompt سے تصویر بنانے کے لیے۔'],
+['🎬','AI Video Generator','AI ویڈیو تخلیق کے لیے۔'],
+['🎙️','AI Voice Generator','AI وائس اور وائس اوور کے لیے۔'],
+['🗣️','Text to Speech','تحریر کو آواز میں بدلنے کے لیے۔'],
+['✍️','Urdu AI Writer','اردو تحریر اور آئیڈیاز کے لیے۔'],
+['🖼️','Thumbnail Maker','YouTube تھمب نیل ڈیزائن کے لیے۔'],
+['✨','Logo Maker','برانڈ لوگو کے آئیڈیاز کے لیے۔'],
+['✂️','Background Remover','تصویر کا بیک گراؤنڈ ہٹانے کے لیے۔']
+];
+function card(t,i){return `<article class="tool" data-name="${t[1].toLowerCase()}"><div class="ico">${t[0]}</div><h3>${t[1]}</h3><p>${t[2]}</p><button onclick="openTool(${i})">Open Tool →</button></article>`}
+document.getElementById('popular').innerHTML=data.slice(0,4).map(card).join('');
+document.getElementById('alltools').innerHTML=data.map(card).join('');
+function go(id){document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));document.getElementById(id).classList.add('active');window.scrollTo({top:0,behavior:'smooth'})}
+function openTool(i){document.getElementById('tooltitle').textContent=data[i][1];document.getElementById('tooldesc').textContent=data[i][2];go('workspace')}
+function searchTools(){let q=document.getElementById('search').value.toLowerCase();document.querySelectorAll('#alltools .tool').forEach(x=>x.style.display=x.dataset.name.includes(q)?'':'none')}
+function demo(e,name){e.preventDefault();alert(name+' ابھی صرف ڈیزائن پریویو ہے۔ اصل اکاؤنٹ سسٹم Backend کے بعد فعال ہوگا۔')}
+</script></body></html>
